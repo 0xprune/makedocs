@@ -1,18 +1,41 @@
 # MAKEDOCS
 
-Practical document tools for PDF, Word, Excel, PowerPoint, images, and AI-assisted workflows.
+<p align="center">
+  Smart document workspace for PDF, Word, Excel, PowerPoint, images, and AI-assisted file tasks.
+</p>
 
-MAKEDOCS dibuat buat bantu kerja dokumen sehari-hari jadi lebih cepat, lebih rapi, dan lebih gampang dicek sebelum file diunduh atau dibagikan.
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-16-black?style=flat-square" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/React-19-111827?style=flat-square" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-5-2563eb?style=flat-square" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/Workspace-PDF%20%7C%20Office%20%7C%20AI-ef4444?style=flat-square" alt="PDF Office AI Workspace" />
+</p>
 
-## ✨ Highlights
+<p align="center">
+  Built for real document work: organize, convert, review, secure, and ask AI without bouncing between five different apps.
+</p>
 
-- PDF tools yang kepakai sehari-hari
-- Convert file lintas format dalam satu workspace
-- AI tools buat ringkas, translate, compare, dan tanya jawab isi dokumen
-- Signature, watermark, crop, rotate, numbering, dan tools edit praktis lain
-- Preview di beberapa workflow penting supaya hasil bisa dicek dulu
+---
 
-## 🧰 Main Features
+## 🚀 What is MAKEDOCS?
+
+MAKEDOCS is a practical document workspace that helps turn messy day-to-day file tasks into a cleaner flow.
+
+Instead of opening separate tools for:
+
+- merging files
+- converting Office documents
+- compressing PDFs
+- signing and watermarking
+- summarizing or translating documents with AI
+
+you do it all in one place.
+
+It is designed to feel fast, straightforward, and helpful for real work, not like a noisy toolbox full of dead buttons.
+
+## 🧭 Inside the workspace
+
+MAKEDOCS is grouped into five core areas:
 
 ### 📁 Organize Files
 
@@ -22,55 +45,71 @@ MAKEDOCS dibuat buat bantu kerja dokumen sehari-hari jadi lebih cepat, lebih rap
 - Extract pages
 - Organize PDF
 - Scan to PDF
+- Compress File
+- Repair PDF
+- OCR PDF
 
 ### 🔄 Convert Files
 
-- PDF to Word
-- Word to PDF
-- PDF to Excel
-- PDF to PowerPoint
-- PDF to JPG
 - JPG to PDF
-- Excel to PDF
+- Word to PDF
 - PowerPoint to PDF
+- Excel to PDF
 - HTML to PDF
+- PDF to JPG
+- PDF to Word
+- PDF to PowerPoint
+- PDF to Excel
+- PDF to PDF/A
 
 ### ✍️ Edit & Review
 
-- Sign PDF
-- Add watermark
 - Rotate PDF
-- Crop PDF
 - Add page numbers
+- Add watermark
+- Crop PDF
+- Sign PDF
+- Redact PDF `soon`
+- Edit PDF `soon`
 
 ### 🔐 Secure Files
 
-- Protect PDF
 - Unlock PDF
-- Repair PDF
-- OCR PDF
+- Protect PDF
+- Sign PDF
+- Compare PDF
 
 ### 🤖 AI Workspace
 
 - AI Summarizer
 - Translate File
-- Compare PDF
+- Compare PDF with AI support
+- Follow-up document chat
 - Quick actions
-- Document chat
 - Source citation
 
-## 💡 Why this project exists
+## ✨ Why this project feels useful
 
-MAKEDOCS bukan dibuat buat jadi kumpulan menu yang bikin capek. Tujuannya simpel:
+MAKEDOCS is not just a converter collection.
 
-- bikin kerja dokumen terasa lebih ringan
-- kasih workflow yang lebih jelas
-- bantu cek hasil sebelum download
-- bikin tools yang sering dipakai ada dalam satu tempat
+The goal is to make document work feel:
 
-## 🖼️ Product Preview
+- faster to finish
+- easier to review
+- less repetitive
+- more organized
+- more human-friendly
 
-Dashboard sekarang sudah dibagi ke beberapa area kerja:
+That is why several tools are built with:
+
+- preview before download
+- compact setup flows
+- AI chat for follow-up questions
+- lightweight document review patterns
+
+## 🖼️ Product snapshot
+
+The current dashboard is built around a simple workspace layout:
 
 - Organize Files
 - Convert Files
@@ -78,28 +117,36 @@ Dashboard sekarang sudah dibagi ke beberapa area kerja:
 - Secure Files
 - AI Workspace
 
-Jadi user tinggal masuk ke kategori yang paling relevan, bukan nyari tool satu-satu dari halaman yang penuh noise.
+That keeps the app easier to scan than a giant flat list of utilities.
 
-> Screenshot dashboard bisa langsung aku masukin ke README begitu Screen Recording permission di macOS sudah diaktifkan.
+> Dashboard screenshot can be added here once the image is saved into the repository.
 
-## 🛠️ Tech Stack
+## 🛠️ Tech stack
+
+### ⚙️ Frontend
 
 - Next.js 16
-- React
+- React 19
 - TypeScript
+
+### 📄 Document tooling
+
 - `pdf-lib`
 - `docx`
 - `xlsx`
 - `pptxgenjs`
 - `sharp`
 - `mammoth`
+
+### 🧠 AI + extraction layer
+
+- MiniMax API
 - `pandoc`
 - `pdftotext`
 - `pdftohtml`
 - `LibreOffice`
-- MiniMax API
 
-## 🚀 Local Development
+## ⚡ Local setup
 
 ### 1. Install dependencies
 
@@ -107,7 +154,7 @@ Jadi user tinggal masuk ke kategori yang paling relevan, bukan nyari tool satu-s
 npm install
 ```
 
-### 2. Run the app
+### 2. Start development server
 
 ```bash
 npm run dev
@@ -119,15 +166,15 @@ Open:
 http://localhost:3000
 ```
 
-### 3. Build production
+### 3. Production build
 
 ```bash
 npm run build
 ```
 
-## 🔐 Environment Variables
+## 🔐 Environment variables
 
-Buat `.env.local` kalau mau pakai AI tools:
+Create `.env.local` for AI features:
 
 ```env
 MINIMAX_API_KEY=your_key_here
@@ -135,9 +182,9 @@ MINIMAX_MODEL=MiniMax-M2.7
 MINIMAX_FAST_MODEL=MiniMax-M2.7
 ```
 
-## ⚙️ Recommended System Tools
+## 🧩 Recommended system tools
 
-Beberapa fitur tetap bisa jalan tanpa semuanya, tapi hasil terbaik biasanya butuh:
+Some features can still run without all of these, but the best results usually need:
 
 - `LibreOffice`
 - `pandoc`
@@ -149,48 +196,32 @@ Beberapa fitur tetap bisa jalan tanpa semuanya, tapi hasil terbaik biasanya butu
 
 ## 📝 Notes
 
-- `PDF to Word` paling bagus untuk PDF digital yang teksnya selectable
-- PDF hasil scan atau layout yang rumit masih bisa beda dari file asli
-- `Word to PDF` lebih rapi kalau engine office tersedia
-- AI export sekarang diarahkan ke format yang lebih ringkas dan profesional
+- `PDF to Word` works best for digital PDFs with selectable text.
+- Complex visual layouts may still differ from the original file.
+- `Word to PDF` is much cleaner when office conversion tools are available locally.
+- AI export is built to stay compact and readable instead of decorative.
 
-## 🌱 Roadmap
+## 🗺️ Roadmap
 
-- Redact PDF
-- Edit PDF
-- Preview lebih banyak tools sebelum download
-- Batch workflow yang lebih luas
-- Vercel frontend + VPS backend conversion
+- Redact PDF visual editor
+- Edit PDF basics
+- More preview-first workflows
+- Better batch file flows
+- Vercel frontend + VPS backend conversion split
 
-## 📦 GitHub Repo Suggestion
+## 🌍 Deployment direction
 
-Kalau mau upload ke GitHub, saran paling clean menurutku:
+The most practical production setup for this project is:
 
-```text
-makedocs
-```
+- frontend on Vercel
+- heavy conversion on a VPS
 
-Alternatif lain:
+That keeps the UI easy to deploy while still allowing tools like `LibreOffice`, `pandoc`, `qpdf`, and related system packages to run properly.
 
-- `makedocs-tools`
-- `makedocs-workspace`
-- `makedocs-app`
+## ❤️ Final note
 
-Suggested GitHub description:
+MAKEDOCS is meant to reduce friction around document work.
 
-```text
-Document tools workspace for PDF, Word, Excel, PowerPoint, images, and AI-assisted file tasks.
-```
+Less tab-hopping. Less repetitive cleanup. Less guessing before download.
 
-## 🌍 Deploy Direction
-
-Untuk next tahap, setup yang paling masuk akal:
-
-- frontend di Vercel
-- heavy conversion di VPS
-
-Karena beberapa workflow dokumen lebih stabil kalau engine sistem seperti LibreOffice, pandoc, qpdf, dan tool sejenis tersedia penuh.
-
-## ❤️ Closing
-
-MAKEDOCS dibuat buat bantu kerja dokumen jadi lebih cepat, lebih jelas, dan lebih nyaman dipakai.
+Just open the workspace, pick a tool, and keep moving.
