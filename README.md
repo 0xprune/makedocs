@@ -39,54 +39,64 @@ MAKEDOCS is grouped into five core areas:
 
 ### 📁 Organize Files
 
-- Merge File
-- Split PDF
-- Remove pages
-- Extract pages
-- Organize PDF
-- Scan to PDF
-- Compress File
-- Repair PDF
-- OCR PDF
+| Tool | What it does | Status |
+| --- | --- | --- |
+| Merge File | Gabungkan PDF atau DOCX ke satu dokumen akhir. | Ready |
+| Split PDF | Pecah semua halaman PDF jadi file terpisah. | Ready |
+| Remove pages | Buang halaman yang tidak dibutuhkan. | Ready |
+| Extract pages | Ambil halaman tertentu ke file baru. | Ready |
+| Organize PDF | Atur ulang urutan halaman secara manual. | Ready |
+| Scan to PDF | Jadikan hasil scan atau foto ke PDF. | Ready |
+| Compress File | Kecilkan ukuran PDF, Office, dan gambar. | Ready |
+| Repair PDF | Rebuild PDF bermasalah agar lebih aman dipakai lagi. | Ready |
+| OCR PDF | Bikin PDF scan lebih searchable. | Ready |
 
 ### 🔄 Convert Files
 
-- JPG to PDF
-- Word to PDF
-- PowerPoint to PDF
-- Excel to PDF
-- HTML to PDF
-- PDF to JPG
-- PDF to Word
-- PDF to PowerPoint
-- PDF to Excel
-- PDF to PDF/A
+| Tool | What it does | Status |
+| --- | --- | --- |
+| JPG to PDF | Gabungkan gambar jadi satu PDF. | Ready |
+| Word to PDF | Ubah DOCX ke PDF. | Ready |
+| PowerPoint to PDF | Ubah slide ke PDF. | Ready |
+| Excel to PDF | Ubah spreadsheet ke PDF. | Ready |
+| HTML to PDF | Render file HTML lokal ke PDF. | Ready |
+| PDF to JPG | Ubah setiap halaman PDF jadi gambar. | Ready |
+| PDF to Word | Ambil isi teks PDF digital ke DOCX. | Ready |
+| PDF to PowerPoint | Konversi PDF ke slide PowerPoint. | Ready |
+| PDF to Excel | Ekstrak tabel PDF ke spreadsheet. | Ready |
+| PDF to PDF/A | Ubah PDF ke mode arsip PDF/A. | Ready |
 
 ### ✍️ Edit & Review
 
-- Rotate PDF
-- Add page numbers
-- Add watermark
-- Crop PDF
-- Sign PDF
-- Redact PDF `soon`
-- Edit PDF `soon`
+| Tool | What it does | Status |
+| --- | --- | --- |
+| Rotate PDF | Putar semua halaman PDF. | Ready |
+| Add page numbers | Tambahkan nomor halaman otomatis. | Ready |
+| Add watermark | Tambahkan watermark dengan pengaturan posisi, warna, opacity, dan sudut. | Ready |
+| Crop PDF | Potong margin atau area luar PDF. | Ready |
+| Sign PDF | Tambahkan tanda tangan dengan preview posisi. | Ready |
+| Redact PDF | Tutup area sensitif di PDF. | Soon |
+| Edit PDF | Edit isi PDF secara lebih bebas. | Soon |
 
 ### 🔐 Secure Files
 
-- Unlock PDF
-- Protect PDF
-- Sign PDF
-- Compare PDF
+| Tool | What it does | Status |
+| --- | --- | --- |
+| Unlock PDF | Buka proteksi PDF dengan password. | Ready |
+| Protect PDF | Tambahkan password ke PDF. | Ready |
+| Sign PDF | Tambahkan alur tanda tangan dokumen. | Ready |
+| Compare PDF | Bandingkan dua PDF dan lihat perbedaannya. | Ready |
 
 ### 🤖 AI Workspace
 
-- AI Summarizer
-- Translate File
-- Compare PDF with AI support
-- Follow-up document chat
-- Quick actions
-- Source citation
+| Tool | What it does | Status |
+| --- | --- | --- |
+| AI Summarizer | Ringkas isi dokumen jadi lebih cepat dibaca. | Ready |
+| Translate File | Terjemahkan isi dokumen ke bahasa lain. | Ready |
+| Compare PDF with AI | Bandingkan dokumen dan bantu jelaskan perubahannya. | Ready |
+| Follow-up document chat | Tanya lanjutan soal isi file yang sama. | Ready |
+| Quick actions | Ambil poin penting, rapikan, atau ubah gaya jawaban lebih cepat. | Ready |
+| Source citation | Tunjukkan sumber halaman atau potongan yang dipakai AI. | Ready |
 
 ## ✨ Why this project feels useful
 
@@ -148,13 +158,20 @@ That keeps the app easier to scan than a giant flat list of utilities.
 
 ## ⚡ Local setup
 
-### 1. Install dependencies
+### 1. Clone from GitHub
+
+```bash
+git clone https://github.com/0xprune/makedocs.git
+cd makedocs
+```
+
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 2. Start development server
+### 3. Start development server
 
 ```bash
 npm run dev
@@ -166,7 +183,7 @@ Open:
 http://localhost:3000
 ```
 
-### 3. Production build
+### 4. Production build
 
 ```bash
 npm run build
